@@ -1,20 +1,14 @@
-<h1 align="center">JSContact</h1>
+<h1 align="center">
+  <a href="https://ydah.github.io/jscontact/"><img src="docs/favicon.svg" width="80" alt=""></a><br>
+  jscontact
+</h1>
 
 <p align="center">JSON contact cards with validation and vCard conversion.</p>
 
 <p align="center">
   <a href="https://rubygems.org/gems/jscontact"><img src="https://img.shields.io/gem/v/jscontact?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/jscontact"><img src="https://img.shields.io/gem/dt/jscontact?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="jscontact.gemspec"><img src="https://img.shields.io/badge/Ruby-3.3%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.3.0"></a>
   <a href="https://github.com/ydah/jscontact/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/jscontact/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ydah/jscontact/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/jscontact/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://ydah.github.io/jscontact/"><img src="https://img.shields.io/badge/website-project-317a66?style=flat-square" alt="Website"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/jscontact/issues"><img src="https://img.shields.io/github/issues/ydah/jscontact?style=flat-square&amp;label=issues" alt="Open issues"></a>
 </p>
 
 <p align="center">
