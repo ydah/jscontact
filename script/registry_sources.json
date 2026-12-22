@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-04",
+  "checked_on": "2026-12-20",
   "sources": {
     "jscontact.xml": {
       "url": "https://www.iana.org/assignments/jscontact/jscontact.xml",
@@ -7,7 +7,7 @@
     },
     "language-subtag-registry.txt": {
       "url": "https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry",
-      "sha256": "755fad43283be7b41ebe3c89ad054b6eaf928f404f9c0edb74799e0eab74beb1"
+      "sha256": "8e63b8727190f7cf5749eab38213958292d08d81da84efadf252ad2186aad113"
     }
   }
 }
